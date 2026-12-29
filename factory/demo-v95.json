@@ -1,0 +1,22 @@
+{
+	"name": "demo-v95",
+	"properties": {
+		"globalParameters": {
+			"email_recipient": {
+				"type": "string",
+				"value": "drawat0302@gmail.com"
+			}
+		},
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "d4c1b40c-ed94-4f39-853d-edbd397daf12",
+		"tenantId": "88785a79-4f1a-4a9e-9373-392d51feddbb"
+	}
+}
